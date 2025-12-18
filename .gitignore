@@ -1,0 +1,21 @@
+# Node / Bun
+node_modules/
+.bun/
+bun.lockb.tmp
+
+# SvelteKit
+.svelte-kit/
+.vercel/
+.netlify/
+
+# Build output
+build/
+dist/
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
